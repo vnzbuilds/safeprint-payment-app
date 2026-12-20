@@ -18,7 +18,7 @@ flutter doctor
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/vincentperezzz/safeprint-payment-app.git
+git clone https://github.com/vnzbuilds/safeprint-payment-app.git
 cd safeprint-payment-app
 ```
 
@@ -50,7 +50,7 @@ Each document contains:
 | `rawText` | string | Full notification text |
 | `capturedAt` | timestamp | Server timestamp when the record was saved |
 
-The main [SafePrint](https://github.com/vincentperezzz/SafePrint) backend reads from this collection to verify GCash payments automatically.
+The main [SafePrint](https://github.com/vnzbuilds/SafePrint) backend reads from this collection to verify GCash payments automatically.
 
 ## Install Dependencies and Run
 
@@ -123,5 +123,5 @@ Do not commit Firebase config or signing secrets. The following are already igno
 
 ## Related Documentation
 
-- [SafePrint main project](https://github.com/vincentperezzz/SafePrint) — web portal, backend, and full vendo system
-- [SafePrint Deployment Guide](https://github.com/vincentperezzz/SafePrint/blob/main/deployment_guide.md) — server, printer, and network setup
+- [SafePrint main project](https://github.com/vnzbuilds/SafePrint) — web portal, backend, and full vendo system
+- [SafePrint Deployment Guide](https://github.com/vnzbuilds/SafePrint/blob/main/deployment_guide.md) — server, printer, and network setup
