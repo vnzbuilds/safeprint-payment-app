@@ -1,6 +1,8 @@
 # SafePrint Payment App
 
-**Android companion app for automated GCash payment verification in the [SafePrint](https://github.com/vincentperezzz/SafePrint) printing vendo system.**
+![SafePrint Payment App: GCash payment verification for SafePrint](docs/banner.webp)
+
+**Android companion app for automated GCash payment verification in the [SafePrint](https://github.com/vnzbuilds/SafePrint) printing vendo system.**
 
 📦 [Installation Guide](INSTALLATION.md)
 
@@ -16,11 +18,11 @@ It acts as the payment verification bridge between a customer's GCash transfer a
 
 ## Connected Project
 
-This repository is the **mobile payment capture component** of [SafePrint](https://github.com/vincentperezzz/SafePrint), a privacy-focused, self-service printing vendo system developed as a capstone research project at **Batangas State University, The National Engineering University** (College of Informatics and Computing Sciences, Alangilan Campus).
+This repository is the **mobile payment capture component** of [SafePrint](https://github.com/vnzbuilds/SafePrint), a privacy-focused, self-service printing vendo system developed as a capstone research project at **Batangas State University, The National Engineering University** (College of Informatics and Computing Sciences, Alangilan Campus).
 
 | Repository | Role |
 |------------|------|
-| [vincentperezzz/SafePrint](https://github.com/vincentperezzz/SafePrint) | Web portal, Django backend, print queue, SNMP printer monitoring, admin dashboard |
+| [vnzbuilds/SafePrint](https://github.com/vnzbuilds/SafePrint) | Web portal, Django backend, print queue, SNMP printer monitoring, admin dashboard |
 | **This repo** (`safeprint-payment-app`) | Android app that captures GCash notifications and writes to Firestore |
 
 **Researchers:** Crystaline M. Datu, Lovely C. Guerra, Jay E. Hosmillo, Vincent P. Perez  
@@ -104,7 +106,7 @@ Each captured record is written to the Firestore collection `gcash_notifications
 - `amount`, `number`, `rawText`
 - `capturedAt` (server timestamp)
 
-The [SafePrint backend](https://github.com/vincentperezzz/SafePrint) reads these records to confirm that a customer has paid before routing the job to a printer.
+The [SafePrint backend](https://github.com/vnzbuilds/SafePrint) reads these records to confirm that a customer has paid before routing the job to a printer.
 
 ---
 
@@ -146,7 +148,7 @@ The [SafePrint backend](https://github.com/vincentperezzz/SafePrint) reads these
 
 See the **[Installation Guide](INSTALLATION.md)** for prerequisites, Firebase setup, running on a device, granting notification access, and release build instructions.
 
-For full SafePrint server, printer, and network deployment, see the [SafePrint Deployment Guide](https://github.com/vincentperezzz/SafePrint/blob/main/deployment_guide.md).
+For full SafePrint server, printer, and network deployment, see the [SafePrint Deployment Guide](https://github.com/vnzbuilds/SafePrint/blob/main/deployment_guide.md).
 
 ---
 
